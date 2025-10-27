@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vezuria Academy - Beranda</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.5rem 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .logo p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-top: 0.3rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            animation: fadeInDown 1s;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            animation: fadeInUp 1s;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+       h2 {
+            color: #667eea;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 0.5rem;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px 12px 0 0;
+        }
+
+        h3 {
+            color: #764ba2;
+            font-size: 1.5rem;
+            margin: 1.5rem 0 1rem;
+        }
+
+        .visi-misi {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+            padding: 2rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+
+        .misi-list {
+            margin-left: 1.5rem;
+        }
+
+        .misi-list li {
+            margin: 1rem 0;
+            padding-left: 0.5rem;
+        }
+
+        .quote {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            font-style: italic;
+            font-size: 1.1rem;
+            margin: 2rem 0;
+        }
+
+        footer {
+            background: #2d3748;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1rem;
+                margin-top: 1rem;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <h1>🎓 Vezuria Academy</h1>
+                <p>Membangun Generasi Cerdas dan Berkarakter</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="guru.html">Struktur Guru</a></li>
+                    <li><a href="kelas-siswa.html">Kelas & Siswa</a></li>
+                    <li><a href="program.html">Program</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <h2>Selamat Datang di Vezuria Academy</h2>
+        <p>Semangat Menuju Kejayaan</p>
+    </div>
+
+    <div class="container">
+        <section id="sejarah">
+            <h2>📜 Sejarah Vezuria Academy</h2>
+            <p>Vezuria Academy berdiri pada tahun <strong>1998</strong> sebagai lembaga pendidikan menengah yang memiliki komitmen kuat dalam membentuk generasi muda yang berkarakter, berilmu, dan siap menghadapi tantangan global. Nama "Vezuria" diambil dari kata yang bermakna semangat menuju kejayaan, melambangkan tekad seluruh pendiri dan warga sekolah untuk terus berkembang dan memberikan kontribusi nyata di dunia pendidikan.</p>
+            
+            <p style="margin-top: 1rem;">Pada masa awal berdirinya, Vezuria Academy hanya memiliki empat ruang kelas sederhana dan sejumlah kecil tenaga pendidik yang memiliki dedikasi tinggi terhadap dunia pendidikan. Dengan semangat kerja keras dan rasa kebersamaan, sekolah ini berkembang pesat dari tahun ke tahun. Dukungan masyarakat, pemerintah, dan para orang tua murid menjadi fondasi penting dalam perjalanan kemajuan sekolah ini.</p>
+            
+            <p style="margin-top: 1rem;">Seiring dengan perkembangan zaman, Vezuria Academy terus berbenah dan berinovasi. Kini sekolah ini telah dilengkapi dengan berbagai fasilitas penunjang seperti laboratorium komputer, perpustakaan modern, ruang praktik keterampilan, laboratorium sains, dan area kegiatan ekstrakurikuler yang mendukung pembentukan karakter dan potensi siswa.</p>
+        </section>
+
+        <section id="visi-misi">
+            <h2>🎯 Visi & Misi</h2>
+            
+            <div class="visi-misi">
+                <h3>Visi</h3>
+                <p>Menjadi lembaga pendidikan unggulan yang menghasilkan peserta didik berprestasi, berkarakter kuat, dan berdaya saing global dengan berlandaskan nilai moral, kedisiplinan, serta semangat kebersamaan.</p>
+            </div>
+
+            <div class="visi-misi">
+                <h3>Misi</h3>
+                <ol class="misi-list">
+                    <li>Menyelenggarakan proses pembelajaran yang aktif, inovatif, dan berorientasi pada pengembangan kemampuan berpikir kritis, kreatif, dan mandiri.</li>
+                    <li>Membentuk peserta didik yang berakhlak mulia, berintegritas tinggi, dan menghargai keberagaman budaya serta lingkungan sekitarnya.</li>
+                    <li>Meningkatkan kompetensi tenaga pendidik dan staf agar mampu beradaptasi dengan kemajuan ilmu pengetahuan dan teknologi.</li>
+                    <li>Mendorong partisipasi aktif seluruh warga sekolah dalam kegiatan sosial, lingkungan, dan kemasyarakatan.</li>
+                    <li>Menjalin kerja sama dengan orang tua, masyarakat, serta dunia usaha untuk menciptakan pendidikan yang relevan dengan kebutuhan zaman.</li>
+                </ol>
+            </div>
+
+            <div class="quote">
+                "Mendidik dengan hati, membangun masa depan dengan ilmu, dan menginspirasi perubahan."
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Vezuria Academy. All Rights Reserved.</p>
+        <p>Bersama Vezuria Academy, belajar bukan sekadar mencari ilmu — tetapi membangun masa depan yang lebih baik.</p>
+    </footer>
+</body>
+</html>

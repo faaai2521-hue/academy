@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program Unggulan - Vezuria Academy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.5rem 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .logo p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-top: 0.3rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+  h2 {
+            color: #667eea;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 0.5rem;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px 12px 0 0;
+        }
+        .intro {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+        }
+
+        .program-grid {
+            display: grid;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .program-card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 2rem;
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .program-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .program-card h3 {
+            color: #667eea;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+
+        .program-card p {
+            margin-bottom: 0.8rem;
+            line-height: 1.8;
+        }
+
+        .quote {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            font-style: italic;
+            font-size: 1.1rem;
+            margin: 2rem 0;
+        }
+
+        footer {
+            background: #2d3748;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1rem;
+                margin-top: 1rem;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <h1>🎓 Vezuria Academy</h1>
+                <p>Membangun Generasi Cerdas dan Berkarakter</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="guru.html">Struktur Guru</a></li>
+                    <li><a href="kelas-siswa.html">Kelas & Siswa</a></li>
+                    <li><a href="program.html">Program</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <h2>💡 Program Unggulan</h2>
+        <p>Vezuria Academy</p>
+    </div>
+
+    <div class="container">
+        <section>
+            <h2>Program Unggulan Vezuria Academy</h2>
+
+            <div class="intro">
+                <p>Sebagai lembaga pendidikan yang berkomitmen untuk mencetak generasi unggul dan berdaya saing tinggi, Vezuria Academy terus mengembangkan berbagai program unggulan yang berfokus pada pengembangan potensi akademik, karakter, serta keterampilan hidup siswa. Program-program ini dirancang agar siswa tidak hanya unggul secara intelektual, tetapi juga memiliki kemampuan beradaptasi, berkolaborasi, dan berinovasi di tengah tantangan era modern.</p>
+            </div>
+
+            <div class="program-grid">
+                <div class="program-card">
+                    <h3>1. Program Akademik Terpadu</h3>
+                    <p>Vezuria Academy menerapkan sistem pembelajaran berbasis student-centered learning, di mana siswa didorong untuk aktif berpikir kritis, berani bertanya, dan mampu memecahkan masalah secara mandiri.</p>
+                    <p>Kurikulum akademik dirancang seimbang antara teori dan praktik dengan memperhatikan kebutuhan siswa serta perkembangan teknologi dan informasi. Selain itu, kegiatan pembelajaran didukung oleh penggunaan media digital, laboratorium modern, dan fasilitas pembelajaran berbasis proyek.</p>
+                </div>
+
+                <div class="program-card">
+                    <h3>2. Program Penguatan Karakter</h3>
+                    <p>Salah satu fokus utama Vezuria Academy adalah pembentukan karakter dan kepribadian siswa. Melalui kegiatan pembiasaan, bimbingan konseling, dan kegiatan keagamaan, sekolah menanamkan nilai-nilai seperti disiplin, tanggung jawab, kejujuran, kerja sama, dan rasa hormat terhadap sesama.</p>
+                    <p>Kegiatan seperti Character Day, upacara rutin, dan program Leadership Camp menjadi sarana nyata untuk menumbuhkan nilai-nilai positif tersebut.</p>
+                </div>
+
+                <div class="program-card">
+                    <h3>3. Program Literasi dan Numerasi</h3>
+                    <p>Untuk meningkatkan kemampuan dasar yang menjadi fondasi setiap pelajar, sekolah melaksanakan berbagai kegiatan literasi seperti Reading Hour, lomba karya tulis, dan pojok baca digital.</p>
+                    <p>Selain itu, program numerasi dikembangkan melalui kegiatan olimpiade matematika, permainan edukatif, dan proyek pemecahan masalah yang menarik dan kontekstual.</p>
+                </div>
+
+                <div class="program-card">
+                    <h3>4. Program Penguasaan Teknologi Digital</h3>
+                    <p>Vezuria Academy menyadari pentingnya penguasaan teknologi di era global. Sekolah menyediakan pelatihan komputer, coding dasar, desain grafis, dan penggunaan aplikasi produktivitas.</p>
+                    <p>Melalui kegiatan Digital Week dan Innovation Project, siswa diajak untuk membuat karya kreatif berbasis teknologi yang bermanfaat bagi masyarakat.</p>
+                </div>
+
+                <div class="program-card">
+                    <h3>5. Program Kewirausahaan dan Life Skill</h3>
+                    <p>Untuk menyiapkan siswa menghadapi dunia nyata, Vezuria Academy mengembangkan program kewirausahaan berbasis praktik. Siswa dilatih untuk merancang ide bisnis sederhana, melakukan simulasi pasar, hingga mempresentasikan hasilnya di depan mentor.</p>
+                    <p>Selain itu, pelatihan life skill seperti komunikasi, manajemen waktu, dan kerja tim diberikan secara terstruktur untuk membentuk pribadi yang mandiri dan tangguh.</p>
+                </div>
+
+                <div class="program-card">
+                    <h3>6. Program Bahasa dan Budaya</h3>
+                    <p>Sekolah juga mengembangkan kemampuan bahasa asing melalui program English Day dan Foreign Language Club. Kegiatan ini bertujuan menumbuhkan kemampuan berkomunikasi lintas budaya serta menanamkan sikap terbuka terhadap keberagaman.</p>
+                    <p>Selain itu, kegiatan kebudayaan seperti Cultural Festival dan Student Exchange Program menjadi ajang bagi siswa untuk mengenal dan menghargai budaya bangsa sendiri maupun budaya global.</p>
+                </div>
+
+                <div class="program-card">
+                    <h3>7. Program Ekstrakurikuler Kreatif</h3>
+                    <p>Untuk menyeimbangkan antara akademik dan minat bakat, Vezuria Academy menyediakan berbagai kegiatan ekstrakurikuler seperti Pramuka, Paskibra, Seni Musik, Tari Tradisional, Klub Bahasa Jepang, Jurnalistik, Esport Edukatif, serta Klub Sains dan Riset.</p>
+                    <p>Setiap kegiatan diarahkan untuk mengembangkan potensi siswa secara menyeluruh — baik dari sisi keterampilan, kepemimpinan, maupun rasa tanggung jawab sosial.</p>
+                </div>
+
+                <div class="program-card">
+                    <h3>8. Program Pengabdian dan Lingkungan</h3>
+                    <p>Vezuria Academy memiliki kepedulian tinggi terhadap lingkungan dan masyarakat. Melalui program Vezuria Care, siswa dilibatkan dalam kegiatan sosial seperti bakti lingkungan, penggalangan dana kemanusiaan, serta kampanye kebersihan dan penghijauan sekolah.</p>
+                    <p>Program ini menumbuhkan kesadaran siswa bahwa pendidikan sejati tidak hanya tentang pengetahuan, tetapi juga tentang kepedulian dan aksi nyata terhadap sesama.</p>
+                </div>
+            </div>
+
+            <div class="quote">
+                "Bersama Vezuria Academy, belajar bukan sekadar mencari ilmu — tetapi membangun masa depan yang lebih baik."
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Vezuria Academy. All Rights Reserved.</p>
+        <p>Dengan rangkaian program unggulan ini, Vezuria Academy berkomitmen untuk menjadi lembaga pendidikan yang mampu membentuk generasi muda yang berilmu, berakhlak, kreatif, serta siap berkontribusi secara positif bagi bangsa dan dunia.</p>
+    </footer>
+</body>
+</html>

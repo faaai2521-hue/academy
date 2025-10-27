@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelas & Siswa - Vezuria Academy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.5rem 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .logo p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-top: 0.3rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+         h2 {
+            color: #667eea;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 0.5rem;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px 12px 0 0;
+        }
+
+        .class-section {
+            margin: 2rem 0;
+        }
+
+        .class-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: opacity 0.3s;
+        }
+
+        .class-header:hover {
+            opacity: 0.9;
+        }
+
+        .class-header h3 {
+            margin: 0;
+            color: white;
+        }
+
+        .class-content {
+            display: none;
+            padding: 1.5rem;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .class-content.active {
+            display: block;
+        }
+
+        .students-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 0.8rem;
+            margin-top: 1rem;
+        }
+
+        .student-item {
+            background: white;
+            padding: 0.8rem 1rem;
+            border-radius: 6px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.2s;
+            font-size: 0.95rem;
+        }
+
+        .student-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #2d3748;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1rem;
+                margin-top: 1rem;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+
+            .students-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <h1>🎓 Vezuria Academy</h1>
+                <p>Membangun Generasi Cerdas dan Berkarakter</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="guru.html">Struktur Guru</a></li>
+                    <li><a href="kelas-siswa.html">Kelas & Siswa</a></li>
+                    <li><a href="program.html">Program</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <h2>🎓 Daftar Siswa</h2>
+        <p>Kelas 1, 2, dan 3</p>
+    </div>
+
+    <div class="container">
+        <section>
+            <h2>Siswa Vezuria Academy</h2>
+
+            <div class="class-section">
+                <div class="class-header" onclick="toggleClass('class1')">
+                    <h3>KELAS 1 (一年生 / Ichinensei) - 60 Siswa</h3>
+                    <span>▼</span>
+                </div>
+                <div class="class-content" id="class1">
+                    <div class="students-grid">
+                        <div class="student-item">1. Haruto Mizuki</div>
+                        <div class="student-item">2. Ayaka Kisaragi</div>
+                        <div class="student-item">3. Renji Sato</div>
+                        <div class="student-item">4. Airi Shion</div>
+                        <div class="student-item">5. Kaito Hoshino</div>
+                        <div class="student-item">6. Natsumi Rena</div>
+                        <div class="student-item">7. Riku Tanaka</div>
+                        <div class="student-item">8. Miyu Hanabira</div>
+                        <div class="student-item">9. Daichi Hayama Jr.</div>
+                        <div class="student-item">10. Hinata Suzume</div>
+                        <div class="student-item">11. Sora Yukimura</div>
+                        <div class="student-item">12. Mei Tachibana</div>
+                        <div class="student-item">13. Tsubasa Ren</div>
+                        <div class="student-item">14. Kana Fujimoto</div>
+                        <div class="student-item">15. Arata Nishino</div>
+                        <div class="student-item">16. Hina Kuroba</div>
+                        <div class="student-item">17. Taiga Minato</div>
+                        <div class="student-item">18. Riko Amane</div>
+                        <div class="student-item">19. Itsuki Watanabe</div>
+                        <div class="student-item">20. Aoi Kasumi</div>
+                        <div class="student-item">21. Yujiro Inoue</div>
+                        <div class="student-item">22. Sayaka Minami</div>
+                        <div class="student-item">23. Reo Aizawa</div>
+                        <div class="student-item">24. Rina Komatsu</div>
+                        <div class="student-item">25. Hiroshi Shindo</div>
+                        <div class="student-item">26. Ema Kirisaki</div>
+                        <div class="student-item">27. Keita Moriyama</div>
+                        <div class="student-item">28. Noa Hoshizaki</div>
+                        <div class="student-item">29. Yuto Kagami</div>
+                        <div class="student-item">30. Miku Serizawa</div>
+                        <div class="student-item">31. Shun Kuroda</div>
+                        <div class="student-item">32. Emi Natsukawa</div>
+                        <div class="student-item">33. Kenta Arai</div>
+                        <div class="student-item">34. Rumi Takahata</div>
+                        <div class="student-item">35. Naoki Himura</div>
+                        <div class="student-item">36. Sakura Ichinose</div>
+                        <div class="student-item">37. Toma Nishikawa</div>
+                        <div class="student-item">38. Yui Kanzaki</div>
+                        <div class="student-item">39. Sho Asahina</div>
+                        <div class="student-item">40. Ami Takahara</div>
+                        <div class="student-item">41. Junpei Onodera</div>
+                        <div class="student-item">42. Ayumi Kinoshita</div>
+                        <div class="student-item">43. Haru Fujita</div>
+                        <div class="student-item">44. Moe Shimizu</div>
+                        <div class="student-item">45. Ryohei Nagisa</div>
+                        <div class="student-item">46. Akari Hoshino</div>
+                        <div class="student-item">47. Kazuki Morita</div>
+                        <div class="student-item">48. Saki Endo</div>
+                        <div class="student-item">49. Hayato Tsukino</div>
+                        <div class="student-item">50. Nao Aihara</div>
+                        <div class="student-item">51. Rento Izumi</div>
+                        <div class="student-item">52. Chika Ayase</div>
+                        <div class="student-item">53. Yuki Hanazono</div>
+                        <div class="student-item">54. Rena Takami</div>
+                        <div class="student-item">55. Eiji Kurosawa</div>
+                        <div class="student-item">56. Haruka Yamane</div>
+                        <div class="student-item">57. Shohei Minagawa</div>
+                        <div class="student-item">58. Minori Asano</div>
+                        <div class="student-item">59. Kazuya Hino</div>
+                        <div class="student-item">60. Yume Arisaka</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="class-section">
+                <div class="class-header" onclick="toggleClass('class2')">
+                    <h3>KELAS 2 (二年生 / Ninensei) - 60 Siswa</h3>
+                    <span>▼</span>
+                </div>
+                <div class="class-content" id="class2">
+                    <div class="students-grid">
+                        <div class="student-item">1. Arisa Nanami</div>
+                        <div class="student-item">2. Takeru Fujinami</div>
+                        <div class="student-item">3. Mizuki Haruna</div>
+                        <div class="student-item">4. Shion Ayabane</div>
+                        <div class="student-item">5. Akito Naruse</div>
+                        <div class="student-item">6. Rin Sakurai</div>
+                        <div class="student-item">7. Keiji Tomura</div>
+                        <div class="student-item">8. Mio Hanazawa</div>
+                        <div class="student-item">9. Daigo Kiryu</div>
+                        <div class="student-item">10. Satsuki Yamada</div>
+                        <div class="student-item">11. Ren Hayasaka</div>
+                        <div class="student-item">12. Hiyori Anzai</div>
+                        <div class="student-item">13. Soma Takagi</div>
+                        <div class="student-item">14. Rina Fujisaki</div>
+                        <div class="student-item">15. Kyohei Amano</div>
+                        <div class="student-item">16. Yukina Misaki</div>
+                        <div class="student-item">17. Jun Arakawa</div>
+                        <div class="student-item">18. Mari Aoshima</div>
+                        <div class="student-item">19. Haruki Sendo</div>
+                        <div class="student-item">20. Kokona Itsuki</div>
+                        <div class="student-item">21. Yuya Shimizu</div>
+                        <div class="student-item">22. Riko Amatsuka</div>
+                        <div class="student-item">23. Shunpei Morino</div>
+                        <div class="student-item">24. Airi Takanashi</div>
+                        <div class="student-item">25. Taiga Hayami</div>
+                        <div class="student-item">26. Naoe Hoshikawa</div>
+                        <div class="student-item">27. Kento Masuda</div>
+                        <div class="student-item">28. Mio Uehara</div>
+                        <div class="student-item">29. Rui Kamiyama</div>
+                        <div class="student-item">30. Ayane Momoka</div>
+                        <div class="student-item">31. Reiji Akeno</div>
+                        <div class="student-item">32. Eri Sasaki</div>
+                        <div class="student-item">33. Toma Shinoda</div>
+                        <div class="student-item">34. Mayu Kisaragi</div>
+                        <div class="student-item">35. Kaito Rindou</div>
+                        <div class="student-item">36. Nozomi Haruka</div>
+                        <div class="student-item">37. Yuto Tanigawa</div>
+                        <div class="student-item">38. Hina Kisaragi</div>
+                        <div class="student-item">39. Ren Aozora</div>
+                        <div class="student-item">40. Kanna Tsukishiro</div>
+                        <div class="student-item">41. Yuji Tachibana</div>
+                        <div class="student-item">42. Fumika Narumi</div>
+                        <div class="student-item">43. Shin Arimura</div>
+                        <div class="student-item">44. Saki Haneda</div>
+                        <div class="student-item">45. Makoto Kusunoki</div>
+                        <div class="student-item">46. Mio Sakuraba</div>
+                        <div class="student-item">47. Kenta Yoshida</div>
+                        <div class="student-item">48. Reina Kuroe</div>
+                        <div class="student-item">49. Hiroto Kaede</div>
+                        <div class="student-item">50. Ami Sugawara</div>
+                        <div class="student-item">51. Kyo Morisaki</div>
+                        <div class="student-item">52. Chihiro Nanase</div>
+                        <div class="student-item">53. Daichi Kazama</div>
+                        <div class="student-item">54. Aiko Hoshimiya</div>
+                        <div class="student-item">55. Takumi Rindo</div>
+                        <div class="student-item">56. Ayame Shiratori</div>
+                        <div class="student-item">57. Sho Yagami</div>
+                        <div class="student-item">58. Kanae Itsuka</div>
+                        <div class="student-item">59. Sota Kamiyu</div>
+                        <div class="student-item">60. Misora Tenmei</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="class-section">
+                <div class="class-header" onclick="toggleClass('class3')">
+                    <h3>KELAS 3 (三年生 / Sannensei) - 60 Siswa</h3>
+                    <span>▼</span>
+                </div>
+                <div class="class-content" id="class3">
+                    <div class="students-grid">
+                        <div class="student-item">1. Haruto Mizuki (Ketua OSIS)</div>
+                        <div class="student-item">2. Ayaka Kisaragi (Wakil Ketua)</div>
+                        <div class="student-item">3. Natsumi Rena (Sekretaris)</div>
+                        <div class="student-item">4. Shou Akeno (Bendahara)</div>
+                        <div class="student-item">5. Kaito Hoshino (Ketua Klub Teknologi)</div>
+                        <div class="student-item">6. Miyu Hanabira (Ketua Klub Seni)</div>
+                        <div class="student-item">7. Tsubasa Ren (Ketua Klub Musik)</div>
+                        <div class="student-item">8. Rina Komatsu</div>
+                        <div class="student-item">9. Yuto Kagami</div>
+                        <div class="student-item">10. Rumi Takahata</div>
+                        <div class="student-item">11. Hiroshi Shindo</div>
+                        <div class="student-item">12. Ema Kirisaki</div>
+                        <div class="student-item">13. Taiga Minato</div>
+                        <div class="student-item">14. Hina Kuroba</div>
+                        <div class="student-item">15. Aoi Kasumi</div>
+                        <div class="student-item">16. Itsuki Watanabe</div>
+                        <div class="student-item">17. Mei Tachibana</div>
+                        <div class="student-item">18. Renji Sato</div>
+                        <div class="student-item">19. Airi Shion</div>
+                        <div class="student-item">20. Daichi Hayama</div>
+                        <div class="student-item">21. Kenta Arai</div>
+                        <div class="student-item">22. Nao Aihara</div>
+                        <div class="student-item">23. Yui Kanzaki</div>
+                        <div class="student-item">24. Shun Kuroda</div>
+                        <div class="student-item">25. Akari Hoshino</div>
+                        <div class="student-item">26. Toma Nishikawa</div>
+                        <div class="student-item">27. Noa Hoshizaki</div>
+                        <div class="student-item">28. Yume Arisaka</div>
+                        <div class="student-item">29. Saki Endo</div>
+                        <div class="student-item">30. Kazuki Morita</div>
+                        <div class="student-item">31. Keita Moriyama</div>
+                        <div class="student-item">32. Moe Shimizu</div>
+                        <div class="student-item">33. Ayumi Kinoshita</div>
+                        <div class="student-item">34. Rento Izumi</div>
+                        <div class="student-item">35. Chika Ayase</div>
+                        <div class="student-item">36. Minori Asano</div>
+                        <div class="student-item">37. Kazuya Hino</div>
+                        <div class="student-item">38. Ryohei Nagisa</div>
+                        <div class="student-item">39. Shohei Minagawa</div>
+                        <div class="student-item">40. Haruka Yamane</div>
+                        <div class="student-item">41. Naoki Himura</div>
+                        <div class="student-item">42. Sakura Ichinose</div>
+                        <div class="student-item">43. Ami Takahara</div>
+                        <div class="student-item">44. Eiji Kurosawa</div>
+                        <div class="student-item">45. Rina Fujisaki</div>
+                        <div class="student-item">46. Haruki Sendo</div>
+                        <div class="student-item">47. Mari Aoshima</div>
+                        <div class="student-item">48. Kento Masuda</div>
+                        <div class="student-item">49. Mio Hanazawa</div>
+                        <div class="student-item">50. Kyohei Amano</div>
+                        <div class="student-item">51. Yukina Misaki</div>
+                        <div class="student-item">52. Shion Ayabane</div>
+                        <div class="student-item">53. Akito Naruse</div>
+                        <div class="student-item">54. Rin Sakurai</div>
+                        <div class="student-item">55. Daigo Kiryu</div>
+                        <div class="student-item">56. Hiyori Anzai</div>
+                        <div class="student-item">57. Soma Takagi</div>
+                        <div class="student-item">58. Mizuki Haruna</div>
+                        <div class="student-item">59. Arisa Nanami</div>
+                        <div class="student-item">60. Takeru Fujinami</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Vezuria Academy. All Rights Reserved.</p>
+        <p>Bersama Vezuria Academy, belajar bukan sekadar mencari ilmu — tetapi membangun masa depan yang lebih baik.</p>
+    </footer>
+
+    <script>
+        function toggleClass(classId) {
+            const content = document.getElementById(classId);
+            content.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
